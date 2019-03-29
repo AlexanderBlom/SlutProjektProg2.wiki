@@ -1,0 +1,1 @@
+Krypteringsprogram som skickar data till en server. Servern krypterar data och skickar tillbaka den till klienten.
