@@ -1,4 +1,3 @@
-# Användarhandledning
 För att programmet ska fungera måste både servern och klienten vara igång.
 Servern kommer att vänta på att en klient ska ansluta till servern.
 Klienten måste ange en IP adress och port som den vill ansluta till.
